@@ -20,6 +20,8 @@
 - Honkai Star Rail: 800944739
 - Battlefield 1 (Premium Pass)
 
+# 🏅Certificate
+[![AWS Certified Solutions Architect - Associate](https://images.credly.com/size/110x110/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/badges/8e8db785-41fb-4a88-81df-ad87721b396a)
 
 # 💻 Tech Stack:
 ![2dgirlismywaifu 's Teck Stack](https://github-readme-tech-stack.vercel.app/api/cards?title=2dgirlismywaifu+%27s+Teck+Stack&align=center&titleAlign=center&borderRadius=7&fontSize=30&showBorder=true&lineHeight=10&lineCount=2&theme=catppuccin_mocha&width=1000&bg=%231e1e2e&badge=%23181825&border=%236c7086&titleColor=%2394e2d5&line1=C-Sharp%2CC%2523%2Cauto%3Boracle%2CJava%2Cauto%3Bkotlin%2CKotlin%2Cauto%3Bcss3%2CCSS3%2Cauto%3Bhtml5%2CHTML5%2Cauto%3Bazure-devops%2CAzure%2Cauto%3Bfirebase%2CFirebase%2Cauto%3B.net%2C.NET%2Cauto%3Bpostman%2CPostman%2Cauto%3B&line2=Apache+Maven%2CApache+Maven%2Cauto%3Bmicrosoft+sql+server%2CMicrosoft+SQL+Server%2Cauto%3Bmariadb%2CMariaDB%2Cauto%3Bmysql%2CMySQL%2Cauto%3Bsqlite%2CSQLite%2Cauto%3Bfigma%2CFigma%2Cauto%3Blinux%2CLinux%2Cauto%3B)
