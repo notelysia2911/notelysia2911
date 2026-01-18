@@ -28,14 +28,14 @@
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=2dgirlismywaifu&hide_border=fasle&borderRadius=7&include_all_commits=true&count_private=false&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)<br/>
+![](https://github-readme-stats-omega-lime-37.vercel.app/api?username=2dgirlismywaifu&hide_border=fasle&borderRadius=7&include_all_commits=true&count_private=false&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)<br/>
 \
 ![](https://github-readme-streak-stats.herokuapp.com/?user=2dgirlismywaifu&theme=catppuccin_mocha&hide_border=fasle&borderRadius=7)<br/>
 \
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=2dgirlismywaifu&hide_border=fasle&borderRadius=7&include_all_commits=true&count_private=true&layout=compact&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=2dgirlismywaifu&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+![](https://github-profile-trophy-winning.vercel.app/?username=2dgirlismywaifu&theme=radical&no-frame=true&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=2dgirlismywaifu&limit=5&borderRadius=7&combine_all_yearly_contributions=true&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)
