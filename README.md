@@ -28,7 +28,7 @@
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats-omega-lime-37.vercel.app/api?username=notelysia2911&hide_border=fasle&borderRadius=7&include_all_commits=true&count_private=false&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)<br/>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=notelysia2911&custom_title=notelysia2911%20stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=notelysia2911&custom_title=notelysia2911%20stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)<br/>
 \
 ![](https://github-readme-streak-stats.herokuapp.com/?user=notelysia2911&theme=catppuccin_mocha&hide_border=fasle&borderRadius=7)<br/>
 \
