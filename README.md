@@ -32,7 +32,7 @@
 \
 ![](https://github-readme-streak-stats.herokuapp.com/?user=notelysia2911&theme=catppuccin_mocha&hide_border=fasle&borderRadius=7)<br/>
 \
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=notelysia2911&hide_border=fasle&borderRadius=7&include_all_commits=true&count_private=true&layout=compact&bg_color=1e1e2e&text_color=cdd6f4&icon_color=cba6f7&title_color=94e2d5)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=notelysia2911&langs_count=3&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api/top-langs?username=notelysia2911&langs_count=3&theme=catppuccin_mocha)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy-winning.vercel.app/?username=notelysia2911&theme=radical&no-frame=true&no-bg=true&margin-w=4)
